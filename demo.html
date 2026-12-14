@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive fictional workshop booking and waitlist prototype.">
+  <title>Workshop Sign-up demo | Karie Beth</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="portfolio.css">
+  <script src="assets/demo.js" defer></script>
+</head>
+<body class="portfolio-subpage workshop-page" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header><a class="brand" href="index.html">Karie Beth<span class="dot">✦</span></a><nav aria-label="Main navigation"><a href="index.html#work">Work</a><a href="index.html#experience">About</a><a href="index.html#learning">Learning</a><a href="index.html#contact">Contact</a></nav></header>
+  <main class="page demo" id="main">
+    <header class="interior-intro">
+      <p class="eyebrow">Interactive prototype</p><h1>Juniper <em>Workshop Studio</em></h1>
+      <p>Reserve the last seat in Printmaking Basics, then see what changes. Try the waitlist for either full class. Use any made-up name; nothing is saved or sent.</p>
+      <a href="work.html#workshop">Read the workshop case study</a>
+    </header>
+    <section class="section" aria-labelledby="sessions">
+      <h2 id="sessions">Upcoming sessions</h2>
+      <noscript><p>Enable JavaScript to interact with this prototype.</p></noscript>
+      <div class="case-grid" id="workshops" hidden>
+        <article class="light" data-class="print">
+          <p class="eyebrow">Sunday · 2:00 p.m.</p><h3>Printmaking Basics</h3><p data-availability></p>
+          <button type="button" class="primary" aria-controls="form-print" aria-expanded="false" data-open>Reserve a seat</button>
+          <form id="form-print" hidden><label for="name-print">Demo name</label><input id="name-print" required maxlength="60" placeholder="e.g., Demo Visitor" autocomplete="off"><div class="actions"><button type="submit" class="primary" data-submit>Confirm reservation</button><button type="button" data-cancel>Cancel</button></div></form>
+        </article>
+        <article class="light" data-class="marble">
+          <p class="eyebrow">Saturday · 11:00 a.m.</p><h3>Paper Marbling</h3><p data-availability></p>
+          <button type="button" class="primary" aria-controls="form-marble" aria-expanded="false" data-open>Join the waitlist</button>
+          <form id="form-marble" hidden><label for="name-marble">Demo name</label><input id="name-marble" required maxlength="60" placeholder="e.g., Demo Visitor" autocomplete="off"><div class="actions"><button type="submit" class="primary" data-submit>Confirm waitlist</button><button type="button" data-cancel>Cancel</button></div></form>
+        </article>
+      </div>
+      <p role="status" id="result"></p>
+      <button id="reset" type="button" hidden>Reset demo</button>
+    </section>
+    <footer><a href="index.html#work">Back to selected work</a><p>Fictional practice project</p></footer>
+  </main>
+</body>
+</html>

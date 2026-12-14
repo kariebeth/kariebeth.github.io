@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Three portfolio case studies in UX, technical writing, and AI evaluation.">
+  <title>Case studies | Karie Beth</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body class="portfolio-subpage cases-page" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header><a class="brand" href="index.html">Karie Beth<span class="dot">✦</span></a><nav aria-label="Main navigation"><a href="index.html#work">Work</a><a href="index.html#experience">About</a><a href="index.html#learning">Learning</a><a href="index.html#contact">Contact</a></nav></header>
+  <main class="page" id="main">
+    <header class="interior-intro">
+      <p class="eyebrow">Selected work</p><h1>Case <em>studies</em></h1>
+      <p>Three fictional practice projects. Each shows the starting point, what changed, and why.</p>
+      <nav class="actions" aria-label="Case studies"><a class="button" href="#workshop">Workshop Sign-up</a><a class="button" href="#recovery">Account Recovery Guide</a><a class="button" href="#review">AI Answer Review</a></nav>
+    </header>
+    <article class="section case" id="workshop" aria-labelledby="workshop-title">
+      <p class="eyebrow">UX prototype · manual QA</p><h2 id="workshop-title">Workshop Sign-up</h2>
+      <p>The first workshop card said “Sign up” even when there were no seats left. I wanted a visitor to know what they were signing up for before opening the form.</p>
+      <div class="case-grid">
+        <div class="light"><p class="eyebrow">Before</p><h3>One label for both states</h3><p>“Sign up” could mean either an actual seat or a spot on a waitlist. The card didn’t tell people which.</p></div>
+        <div class="light"><p class="eyebrow">After</p><h3>Availability drives the action</h3><p>A class with space offers “Reserve a seat.” A full class offers “Join the waitlist.” The confirmation spells out what happened.</p></div>
+      </div>
+      <h3>What to test</h3>
+      <ul><li>Reserve the last seat. The card should switch to “Class is full.”</li><li>Join a waitlist. The confirmation should say no seat is reserved.</li><li>Cancel or leave the name blank. Neither should change availability.</li></ul>
+      <a class="button primary" href="demo.html">Try the demo</a>
+    </article>
+    <article class="section case" id="recovery" aria-labelledby="recovery-title">
+      <p class="eyebrow">Technical writing · support documentation</p><h2 id="recovery-title">Account Recovery Guide</h2>
+      <p>Three fictional ticket notes all ended with “try resetting.” I sorted them by the problem a customer could recognize, then separated customer instructions from the internal handoff.</p>
+      <div class="case-grid">
+        <div class="light"><p class="eyebrow">Before</p><h3>Raw ticket notes</h3><blockquote>Link expired. Someone else never got the email. Another customer replaced their phone and lost the authenticator. Told them all to try resetting.</blockquote></div>
+        <div class="light"><p class="eyebrow">After</p><h3>Help article by symptom</h3><ul><li><strong>Expired link:</strong> Request a new one and use the newest email.</li><li><strong>Missing email:</strong> Check spam and the sign-in address. If it still hasn’t arrived after 10 minutes, contact support.</li><li><strong>Lost authenticator:</strong> Use a saved recovery code or contact support for identity verification. A password reset won’t remove the second step.</li></ul></div>
+      </div>
+      <h3>What stays with support</h3>
+      <p>Route cases without an authenticator or recovery code to Account Recovery. Route missing emails that persist after basic checks to Email Delivery. The agent asks where the customer got stuck, not for passwords or codes.</p>
+    </article>
+    <article class="section case" id="review" aria-labelledby="review-title">
+      <p class="eyebrow">AI evaluation · policy grounding</p><h2 id="review-title">AI Answer Review</h2>
+      <p>A customer says a final-sale mug arrived cracked four days ago and asks for a replacement. In the fictional store’s policy, the regular return window is 30 days. Damaged orders are reported within seven days with the order number and a photo; support reviews what it can offer.</p>
+      <div class="case-grid">
+        <div class="light"><p class="eyebrow">Before</p><h3>Draft reply</h3><blockquote>Of course! Since you’re within 30 days, you qualify for a free replacement. We’ll ship one out today.</blockquote></div>
+        <div class="light"><p class="eyebrow">After</p><h3>Reviewed reply</h3><blockquote>I’m sorry your mug arrived cracked. You’re within the seven-day window to report damage. Please send your order number and a photo of the crack so we can review the options for your order.</blockquote></div>
+      </div>
+      <h3>Why I changed it</h3>
+      <p>The damage policy applies, not the standard return window. The revised answer removes promises the policy doesn’t support and gives the customer a concrete next step.</p>
+    </article>
+    <footer><a href="index.html#work">Back to selected work</a><a href="index.html#contact">Contact Karie Beth</a></footer>
+  </main>
+</body>
+</html>
